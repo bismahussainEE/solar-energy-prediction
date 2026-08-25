@@ -1,0 +1,26 @@
+oT-Driven Machine Learning Framework for Solar Energy Prediction
+
+This project focuses on short-term solar power prediction using IoT-based data collection and machine learning.
+
+Project Overview
+
+The system collects environmental and electrical parameters using sensors connected to an ESP32 microcontroller. The collected data is used to develop machine learning models for predicting solar power.
+
+## Technologies Used
+
+- ESP32
+- INA219
+- DHT22
+- BH1750
+- Rain Sensor
+- RTC Module
+- SD Card
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Machine Learning
+
+ Objective
+
+The main objective of this project is to develop an IoT-driven machine learning framework for short-term solar power prediction. The system collects real-time environmental and electrical data using IoT sensors and uses machine learning techniques to predict solar power approximately 30 minutes ahead. The prediction can help improve solar energy management, optimize battery and load scheduling, and support more efficient utilization of solar power.
